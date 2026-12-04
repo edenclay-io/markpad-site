@@ -3,19 +3,19 @@
     <channel>
         <title>SageMark</title>
         <item>
-            <title>0.1.2913</title>
-            <pubDate>Thu, 03 Dec 2026 18:53:08 -0600</pubDate>
-            <sparkle:version>2913</sparkle:version>
-            <sparkle:shortVersionString>0.1.2913</sparkle:shortVersionString>
+            <title>0.1.2920</title>
+            <pubDate>Thu, 03 Dec 2026 21:20:42 -0600</pubDate>
+            <sparkle:version>2920</sparkle:version>
+            <sparkle:shortVersionString>0.1.2920</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/edenclay-io/markpad-site/releases/download/v0.1.2913/SageMark-0.1.2913.dmg" length="37269938" type="application/octet-stream" sparkle:edSignature="zzhXWkF/v5PRs89dU6/VAMcoA4g4xpQ+jnliLdNLtTTMa6xpPn2nNR3xnjIcWhKLSQEZn+QfD+qp3V7hYf9tBA=="/>
+            <enclosure url="https://github.com/edenclay-io/markpad-site/releases/download/v0.1.2920/SageMark-0.1.2920.dmg" length="37268863" type="application/octet-stream" sparkle:edSignature="03xgl1Z5n7sKbiofbYeTmMcsYsUGCW7+E6eTuISwMRvKMo/VNHe58BzhpbksyiW/KUrPgy5kpzIOAAmwh/OBBQ=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/edenclay-io/markpad-site/releases/download/v0.1.2913/SageMark2913-2865.delta" sparkle:deltaFrom="2865" length="3934022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6huxQihsxJNaaScFZiwtepYjhi4BEanr4Brv3WmiBTS6iDH2NWmHrG9+pRkHaLJBmouX4fHTaOcmFWxc+dAGAQ=="/>
-                <enclosure url="https://github.com/edenclay-io/markpad-site/releases/download/v0.1.2913/SageMark2913-2850.delta" sparkle:deltaFrom="2850" length="4051086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7aDLL6P/D1YY6Zb+H/Fto+dtaMF0PfXJ9z+fCWBxhUZBWYHD4JhlV1Yar5ARa8T8IszuOu4l7cuU6LZ8jx6CDg=="/>
-                <enclosure url="https://github.com/edenclay-io/markpad-site/releases/download/v0.1.2913/SageMark2913-2836.delta" sparkle:deltaFrom="2836" length="4053366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3rR34lLbi1Oqe9Nigd/wnVMCgNABs6Cxc9HBfESPl1x1R+5GtiBGD60aDZxZTD4qiqqPYanWDx4bbTZqhhjiDQ=="/>
-                <enclosure url="https://github.com/edenclay-io/markpad-site/releases/download/v0.1.2913/SageMark2913-2818.delta" sparkle:deltaFrom="2818" length="4301530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="y7TpHLRkROA6MCCf8HMDbXT6vDXfgPyasToS/A/tHRO8uDr1K3PbXEoqPhiLbJyC8JJmqO3h43XaPsU5DIBUAg=="/>
-                <enclosure url="https://github.com/edenclay-io/markpad-site/releases/download/v0.1.2913/SageMark2913-2789.delta" sparkle:deltaFrom="2789" length="5637178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qWzou706OTjYfBJGAlkhJB1yRCyBhCjpSk6BMiV1pVsE2lPeNUp4NJmYb12hxlY7M7SpJoWkyUm5+Ts+4rxRDA=="/>
+                <enclosure url="https://github.com/edenclay-io/markpad-site/releases/download/v0.1.2920/SageMark2920-2913.delta" sparkle:deltaFrom="2913" length="1326502" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2IG+wD5FaEPuAyGKGG0cZZ+QNtjV+2uQtR9d3mbZfW2Nj2xPglKq4+ABYgxDEHX/NG/9Us+DCeLyH5AphSdCDg=="/>
+                <enclosure url="https://github.com/edenclay-io/markpad-site/releases/download/v0.1.2920/SageMark2920-2865.delta" sparkle:deltaFrom="2865" length="3991142" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KH6q5/6fa309U08MMTAmNFFJlc12MToNM+We2vDfnNvaB5ei5fsiEd1TY0hFnZDbakDDsy+mPRL0nnKzBFixBg=="/>
+                <enclosure url="https://github.com/edenclay-io/markpad-site/releases/download/v0.1.2920/SageMark2920-2850.delta" sparkle:deltaFrom="2850" length="4110674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2Cy3aHQt/hY+gRfAa9v/15cj4xRyBJpViZxjIrBOyUKLjnswA+Cx1lxD9xiMoj6qKNG06sZrugLexIYYeFEdDA=="/>
+                <enclosure url="https://github.com/edenclay-io/markpad-site/releases/download/v0.1.2920/SageMark2920-2836.delta" sparkle:deltaFrom="2836" length="4114122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xeA2WbXkTkBKdWZcTt6tv0ON1Be26vulLypZHhe80jAQKBqmMVe+A9C+6fZPTtWnYwaDqrpYfA+k+Te9BtEbCQ=="/>
+                <enclosure url="https://github.com/edenclay-io/markpad-site/releases/download/v0.1.2920/SageMark2920-2818.delta" sparkle:deltaFrom="2818" length="4353578" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="J8vN1/P6Iy/bxt+V0PRJEvSN/jC9m8+nxWBs+vEaE9TdPaLuWnrheWmztM6lqbPDUvf0lNaAqwtEzJWj9rm4BQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
