@@ -1,0 +1,101 @@
+{
+  "about": "A SageMark theme: cool-warm linen paper and muted eucalyptus sage.",
+  "chrome": {
+    "radius": 4,
+    "sidebarRowHeight": 24,
+    "tabHeight": 28
+  },
+  "colors": {
+    "accent": {
+      "dark": "#84B89B",
+      "light": "#386950"
+    },
+    "chrome": {
+      "dark": "#1C211E",
+      "light": "#ECEFE9"
+    },
+    "diffAdded": {
+      "dark": "#7CC58B",
+      "light": "#2D6E48"
+    },
+    "diffRemoved": {
+      "dark": "#E07D72",
+      "light": "#A63D32"
+    },
+    "editor": {
+      "dark": "#151917",
+      "light": "#F7F8F5"
+    },
+    "headings": {
+      "dark": "#ECF2ED",
+      "light": "#1A2B22"
+    },
+    "ink": {
+      "dark": "#E2E7E3",
+      "light": "#1E2521"
+    },
+    "secondary": {
+      "dark": "#9AA89F",
+      "light": "#536058"
+    },
+    "sidebar": {
+      "dark": "#101311",
+      "light": "#ECEFE9"
+    },
+    "statusBar": {
+      "dark": "#101311",
+      "light": "#E5EAE2"
+    },
+    "syntax": {
+      "comment": {
+        "dark": "#77857C",
+        "light": "#76847B"
+      },
+      "function": {
+        "dark": "#82B3D1",
+        "light": "#2C5A78"
+      },
+      "keyword": {
+        "dark": "#84B89B",
+        "light": "#33664C"
+      },
+      "number": {
+        "dark": "#E0867A",
+        "light": "#9E3E33"
+      },
+      "string": {
+        "dark": "#D8A878",
+        "light": "#8A5322"
+      },
+      "type": {
+        "dark": "#B3A6D9",
+        "light": "#5B527A"
+      }
+    },
+    "tertiary": {
+      "dark": "#6E7C73",
+      "light": "#7B8880"
+    },
+    "titleRule": {
+      "dark": "#84B89B4C",
+      "light": "#38695047"
+    }
+  },
+  "fonts": {
+    "body": "Geist",
+    "code": "IBM Plex Mono",
+    "headingWeight": "semibold",
+    "headings": "Literata"
+  },
+  "name": "Sage",
+  "washes": {
+    "hairline": {
+      "dark": 0.09,
+      "light": 0.1
+    },
+    "sidebarSelection": {
+      "dark": 0.16,
+      "light": 0.11
+    }
+  }
+}

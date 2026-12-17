@@ -1,0 +1,103 @@
+{
+  "about": "A SageMark theme: low-glare warm espresso and oat paper with no grain.",
+  "chrome": {
+    "radius": 5,
+    "sidebarRowHeight": 24,
+    "tabHeight": 28
+  },
+  "colors": {
+    "accent": {
+      "dark": "#DDA05C",
+      "light": "#A35827"
+    },
+    "chrome": {
+      "dark": "#221D19",
+      "light": "#ECE5D7"
+    },
+    "diffAdded": {
+      "dark": "#8CC278",
+      "light": "#3E6E3B"
+    },
+    "diffRemoved": {
+      "dark": "#E07D6B",
+      "light": "#A63D2F"
+    },
+    "editor": {
+      "dark": "#1B1714",
+      "light": "#F6F1E7"
+    },
+    "headings": {
+      "dark": "#F1E8D8",
+      "light": "#211A14"
+    },
+    "ink": {
+      "dark": "#E6DCCB",
+      "light": "#29221C"
+    },
+    "secondary": {
+      "dark": "#A99D8E",
+      "light": "#665B50"
+    },
+    "sidebar": {
+      "dark": "#14110F",
+      "light": "#ECE5D7"
+    },
+    "statusBar": {
+      "dark": "#14110F",
+      "light": "#E5DDD0"
+    },
+    "syntax": {
+      "comment": {
+        "dark": "#827669",
+        "light": "#85796C"
+      },
+      "function": {
+        "dark": "#8EB4CC",
+        "light": "#3D5D73"
+      },
+      "keyword": {
+        "dark": "#DDA05C",
+        "light": "#9E5322"
+      },
+      "number": {
+        "dark": "#E0836E",
+        "light": "#A33E30"
+      },
+      "string": {
+        "dark": "#99C27E",
+        "light": "#466E3A"
+      },
+      "type": {
+        "dark": "#E0B87A",
+        "light": "#7A5329"
+      }
+    },
+    "tertiary": {
+      "dark": "#7A6F63",
+      "light": "#877B6E"
+    }
+  },
+  "fonts": {
+    "body": "Literata",
+    "code": "IBM Plex Mono",
+    "headingWeight": "semibold",
+    "headings": "Literata"
+  },
+  "metrics": {
+    "cardRadius": 5,
+    "checkboxRadius": 3,
+    "measure": 640,
+    "quoteBarWidth": 2
+  },
+  "name": "Candlelight",
+  "washes": {
+    "hairline": {
+      "dark": 0.09,
+      "light": 0.09
+    },
+    "sidebarSelection": {
+      "dark": 0.16,
+      "light": 0.11
+    }
+  }
+}

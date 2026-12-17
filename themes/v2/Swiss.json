@@ -1,0 +1,94 @@
+{
+  "about": "A SageMark theme: crisp neutral mist, Swiss typography and Prussian blue.",
+  "chrome": {
+    "radius": 2,
+    "sidebarRowHeight": 23,
+    "tabHeight": 27
+  },
+  "colors": {
+    "accent": {
+      "dark": "#7AAAE6",
+      "light": "#235591"
+    },
+    "chrome": {
+      "dark": "#1A1E24",
+      "light": "#EFF1F4"
+    },
+    "editor": {
+      "dark": "#13161A",
+      "light": "#F9FAFB"
+    },
+    "headings": {
+      "dark": "#F0F3F7",
+      "light": "#12151A"
+    },
+    "ink": {
+      "dark": "#E4E8EE",
+      "light": "#171A1F"
+    },
+    "secondary": {
+      "dark": "#9AA3B0",
+      "light": "#545B66"
+    },
+    "sidebar": {
+      "dark": "#0E1013",
+      "light": "#EFF1F4"
+    },
+    "statusBar": {
+      "dark": "#0E1013",
+      "light": "#E8EBEF"
+    },
+    "syntax": {
+      "comment": {
+        "dark": "#737C8A",
+        "light": "#7B8390"
+      },
+      "function": {
+        "dark": "#E4E8EE",
+        "light": "#171A1F"
+      },
+      "keyword": {
+        "dark": "#7AAAE6",
+        "light": "#235591"
+      },
+      "number": {
+        "dark": "#E39278",
+        "light": "#9E442A"
+      },
+      "string": {
+        "dark": "#7AC2A5",
+        "light": "#2A6B53"
+      },
+      "type": {
+        "dark": "#A9A4E6",
+        "light": "#4E4A8C"
+      }
+    },
+    "tertiary": {
+      "dark": "#6D7684",
+      "light": "#7E8692"
+    }
+  },
+  "fonts": {
+    "body": "Geist",
+    "code": "JetBrains Mono",
+    "headingWeight": "semibold",
+    "headings": "Geist"
+  },
+  "metrics": {
+    "cardRadius": 2,
+    "checkboxRadius": 2,
+    "quoteBarWidth": 2
+  },
+  "name": "Swiss",
+  "washes": {
+    "hairline": {
+      "dark": 0.1,
+      "light": 0.1
+    },
+    "sidebarSelection": {
+      "dark": 0.16,
+      "light": 0.1
+    }
+  }
+}

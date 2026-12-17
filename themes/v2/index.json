@@ -4,7 +4,7 @@
       "id": "sepia",
       "name": "Sepia",
       "author": "SageMark",
-      "description": "Warm brown paper with a faint grain, an amber accent and warm code colours.",
+      "description": "Warm brown paper with a faint grain, an amber accent and warm code colors.",
       "file": "Sepia.json",
       "preview": "previews/Sepia-light-closeup.jpg",
       "previews": {
@@ -112,7 +112,7 @@
       "id": "newsprint",
       "name": "Newsprint",
       "author": "SageMark",
-      "description": "Grey-cream newsprint with a grain, heavy Literata, a rule under the title, monochrome code.",
+      "description": "Gray-cream newsprint with a grain, heavy Literata, a rule under the title, monochrome code.",
       "file": "Newsprint.json",
       "preview": "previews/Newsprint-light-closeup.jpg",
       "previews": {
@@ -136,7 +136,7 @@
       "id": "legible",
       "name": "Legible",
       "author": "SageMark",
-      "description": "Atkinson Hyperlegible for every letter, every colour at least 4.5:1, a rule under the title.",
+      "description": "Atkinson Hyperlegible for every letter, every color at least 4.5:1, a rule under the title.",
       "file": "Legible.json",
       "preview": "previews/Legible-light-closeup.jpg",
       "previews": {
@@ -157,10 +157,76 @@
       ]
     },
     {
+      "id": "sage",
+      "name": "Sage",
+      "author": "SageMark",
+      "description": "Limestone paper and eucalyptus sage; Literata titles over Geist body, quiet botanical code colors.",
+      "file": "Sage.json",
+      "preview": "previews/Sage-light-closeup.jpg",
+      "previews": {
+        "light": {
+          "window": "previews/Sage-light-window.jpg",
+          "closeup": "previews/Sage-light-closeup.jpg"
+        },
+        "dark": {
+          "window": "previews/Sage-dark-window.jpg",
+          "closeup": "previews/Sage-dark-closeup.jpg"
+        }
+      },
+      "sha256": [
+        "9edcd032eccf07df04da7d2b177c074be926d5e1ec7da6ddd58cd02b163b8402"
+      ],
+      "previousSha256": []
+    },
+    {
+      "id": "swiss",
+      "name": "Swiss",
+      "author": "SageMark",
+      "description": "Calm modernist sans: Geist and JetBrains Mono on cool mist paper with a Prussian-blue accent.",
+      "file": "Swiss.json",
+      "preview": "previews/Swiss-light-closeup.jpg",
+      "previews": {
+        "light": {
+          "window": "previews/Swiss-light-window.jpg",
+          "closeup": "previews/Swiss-light-closeup.jpg"
+        },
+        "dark": {
+          "window": "previews/Swiss-dark-window.jpg",
+          "closeup": "previews/Swiss-dark-closeup.jpg"
+        }
+      },
+      "sha256": [
+        "e23b72fa379cd71d3addc1e708c19cdef62ea6d0d416f0b1f4fe083ece2cf13e"
+      ],
+      "previousSha256": []
+    },
+    {
+      "id": "candlelight",
+      "name": "Candlelight",
+      "author": "SageMark",
+      "description": "Smooth oat cream by day and warm zero-grain espresso by night, Literata with honey-copper accents.",
+      "file": "Candlelight.json",
+      "preview": "previews/Candlelight-light-closeup.jpg",
+      "previews": {
+        "light": {
+          "window": "previews/Candlelight-light-window.jpg",
+          "closeup": "previews/Candlelight-light-closeup.jpg"
+        },
+        "dark": {
+          "window": "previews/Candlelight-dark-window.jpg",
+          "closeup": "previews/Candlelight-dark-closeup.jpg"
+        }
+      },
+      "sha256": [
+        "e42a59d39d4f2d6fb4cebc0c9dd6123eb54c4f9095d51a1ed986c65418e045a5"
+      ],
+      "previousSha256": []
+    },
+    {
       "id": "nord",
       "name": "Nord",
       "author": "Port · MIT",
-      "description": "Arctic blue-grey. Nord is dark-first; the light side follows its bright-ambiance guide. Contrast-adjusted (light and dark).",
+      "description": "Arctic blue-gray. Nord is dark-first; the light side follows its bright-ambiance guide. Contrast-adjusted (light and dark).",
       "file": "Nord.json",
       "preview": "previews/Nord-light-closeup.jpg",
       "previews": {
@@ -235,7 +301,7 @@
       "id": "solarized",
       "name": "Solarized",
       "author": "Port · MIT",
-      "description": "The classic sixteen colours in light and dark, gold and orange headings. Contrast-adjusted (light and dark).",
+      "description": "The classic sixteen colors in light and dark, gold and orange headings. Contrast-adjusted (light and dark).",
       "file": "Solarized.json",
       "preview": "previews/Solarized-light-closeup.jpg",
       "previews": {
@@ -405,6 +471,28 @@
         "cdbabb861f0455af11afbd0025d4e64d17537b88c18a7e4a5f15ccd9948be13e",
         "7e7d10c17e16b1970ec0f4800148950841a714f8cad6176aa812bce382a83b8f"
       ]
+    },
+    {
+      "id": "flexoki",
+      "name": "Flexoki",
+      "author": "Port · MIT",
+      "description": "Inky pigments on warm paper and deep black, Geist titles over Charter. Contrast-adjusted (light and dark).",
+      "file": "Flexoki.json",
+      "preview": "previews/Flexoki-light-closeup.jpg",
+      "previews": {
+        "light": {
+          "window": "previews/Flexoki-light-window.jpg",
+          "closeup": "previews/Flexoki-light-closeup.jpg"
+        },
+        "dark": {
+          "window": "previews/Flexoki-dark-window.jpg",
+          "closeup": "previews/Flexoki-dark-closeup.jpg"
+        }
+      },
+      "sha256": [
+        "00a1cc0b1c02d8beed2f12fbabd1d26d985cbc94cf989cb677ea2f4d09dce690"
+      ],
+      "previousSha256": []
     }
   ],
   "builtins": [

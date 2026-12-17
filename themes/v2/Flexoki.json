@@ -1,0 +1,95 @@
+{
+  "about": "Colours from Flexoki (Light and Dark), © 2023 Steph Ango, MIT licence (github.com/kepano/flexoki). SageMark moved the lightness of some colours, hue kept, to meet its contrast floors (light: secondary, link, h1, syntax.keyword, syntax.string, syntax.function, diffAdded; dark: diffRemoved).",
+  "chrome": {
+    "radius": 4,
+    "sidebarRowHeight": 24,
+    "tabHeight": 28
+  },
+  "colors": {
+    "accent": {
+      "dark": "#3AA99F",
+      "light": "#24837B"
+    },
+    "chrome": {
+      "dark": "#1C1B1A",
+      "light": "#F2F0E5"
+    },
+    "diffAdded": {
+      "dark": "#879A39",
+      "light": "#5F770A"
+    },
+    "diffRemoved": {
+      "dark": "#D4594D",
+      "light": "#AF3029"
+    },
+    "editor": {
+      "dark": "#100F0F",
+      "light": "#FFFCF0"
+    },
+    "h1": {
+      "dark": "#3AA99F",
+      "light": "#237F77"
+    },
+    "h2": {
+      "dark": "#DA702C",
+      "light": "#BC5215"
+    },
+    "ink": {
+      "dark": "#CECDC3",
+      "light": "#100F0F"
+    },
+    "link": {
+      "dark": "#3AA99F",
+      "light": "#237F77"
+    },
+    "secondary": {
+      "dark": "#878580",
+      "light": "#676662"
+    },
+    "sidebar": {
+      "dark": "#1C1B1A",
+      "light": "#F2F0E5"
+    },
+    "statusBar": {
+      "dark": "#1C1B1A",
+      "light": "#E6E4D9"
+    },
+    "syntax": {
+      "comment": {
+        "dark": "#6F6E69",
+        "light": "#878580"
+      },
+      "function": {
+        "dark": "#DA702C",
+        "light": "#B75014"
+      },
+      "keyword": {
+        "dark": "#879A39",
+        "light": "#5F770A"
+      },
+      "number": {
+        "dark": "#8B7EC8",
+        "light": "#5E409D"
+      },
+      "string": {
+        "dark": "#3AA99F",
+        "light": "#227B73"
+      },
+      "type": {
+        "dark": "#4385BE",
+        "light": "#205EA6"
+      }
+    },
+    "tertiary": {
+      "dark": "#6F6E69",
+      "light": "#878580"
+    }
+  },
+  "fonts": {
+    "body": "serif",
+    "code": "IBM Plex Mono",
+    "headingWeight": "semibold",
+    "headings": "Geist"
+  },
+  "name": "Flexoki"
+}
